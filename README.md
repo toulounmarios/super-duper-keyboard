@@ -8,8 +8,8 @@ anyways, for anyone who is suprisingly interested in my project here are the key
   first of all, the microcontrollers im using are a pair of seeed xiao nRF52840s, the normal ones will do just fine.
     the pcb was designed on kicad with the libraries from the hackclub stasis event starter project (the split keyboard one) and is manufactured via jlcpcb
    my switches are the kailh choc v2 deep sea silent whale brown switches, due to their tactile yet silent profile.
-   for the batteries i havent decided on a li-po battery size for now
-  both the case and keycaps ill design after i get the pcb in hand for refernce and ideas 
+   for the batteries i am using a pair of soldered li-po batteries
+  both the case and keycaps are fully 3d printed  
 
 
 Now, as for my mistakes, there are afew:
@@ -21,9 +21,7 @@ Now, as for my mistakes, there are afew:
  
  &emsp; 2) try to simplify your models in the pcb editor as much as possible. this is because services like jlcpcb change the shipping 
     and manufacturing costs drastically depending on the size of the pcb, but also stuff like the number of layers on your pcb or the pating and stuff
- 
- 
- &emsp; 3) thats it for now
+
 
 
 my key inspo for this project was the corne layout for split keyboards and the typeractive corn pcb aluminum case for the pcb and case design
